@@ -1,5 +1,8 @@
 Doc'sDocs Application
 
+The Doc'sDocs helps you to store and arrange your patient data, drugs and pictures easily.
+For taking and storing Medical pictures it needs to access your camera and storage.
+
 با توصیه جمعی از همکاران شما برای مدیریت کردن مناسب اطلاعات بیماران شما طراحی شده است Doc'sDocs
 
 با این نرم افزار قادر خواهید بود پرونده بیماران خاص خود را همیشه در موبایل یا تبلت خود داشته باشید
